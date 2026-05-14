@@ -15,6 +15,7 @@
   ;; Apps, Controllers, Actions
   (:export #:app
            #:*app*
+           #:route-prefix
            #:controller
            #:find-controller
            #:process-action-output
